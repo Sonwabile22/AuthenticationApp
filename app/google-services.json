@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "40289478002",
+    "project_id": "authenticationdemo-ab65e",
+    "storage_bucket": "authenticationdemo-ab65e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40289478002:android:3413393bffc4650e6a29eb",
+        "android_client_info": {
+          "package_name": "com.example.authenticationdemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA824gkDAlqpIvtKsMr_aa8krwIEH19YbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
